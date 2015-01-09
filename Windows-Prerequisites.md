@@ -2,4 +2,4 @@ Windows is unsupported for installation, but running Jankbot on windows is very 
 
 Luckily, ursa has a section on how to install the things needed for it to work on windows.
 
-If you are trying to get Jankbot to work on windows and you are having issues, please read [this section](https://github.com/NodePrime/ursa#testing) of the README on the ursa repository.
+**If you are trying to get Jankbot to work on windows and you are having issues, please read [this section](https://github.com/NodePrime/ursa#testing) of the README on the ursa repository.**
