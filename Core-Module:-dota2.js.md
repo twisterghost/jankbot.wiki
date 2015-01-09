@@ -6,3 +6,5 @@ which is the full Dota2 client. For more info, see
 ##### `dota2.client`
 
 An instance of `node-dota2`
+
+**This module is a work in progress and will soon expose more simple functionality to do things like host matches, enter lobbies, etc.**
