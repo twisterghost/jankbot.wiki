@@ -1,4 +1,4 @@
-## Set Up Admin Privilages
+## Set Up Admin Privileges
 
 To use the admin commands, you will need to let Jankbot know who is an admin. To
 do this, you will need to add the Steam ID numbers to the config file. To find
