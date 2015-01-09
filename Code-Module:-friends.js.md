@@ -1,5 +1,3 @@
-## friends.js
-
 The friends.js module gives access to the friends list, messaging and friend
 management. It exposes a cornucopia of helpful functions:
 
