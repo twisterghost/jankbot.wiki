@@ -56,11 +56,8 @@ Now we have `"displayName" : "Jankbot",`. This is pretty self explanatory. This
 is the name Jankbot will show up as on your friends list.
 
 Finally we come to `"dictionary" : "english.json"`. Jankbot is built for DotA 2
-which is highly international. So, Jankbot can learn different languages!
-Unfortunately, JankDota's developers aren't fluent in much else besides English
-and idiocy, so we only have an English dictionary out of the box. **HINT HINT
-if any multilingual people out there want to translate and make some
-dictionaries we would love you forever!**
-
-Anyway, to use a different dictionary file, change that value to point to the
-dictionary you'd like to use.
+which is highly international. So, Jankbot can learn different languages! You can
+specify the dictionary to use on this line. You can use any of the pre-packaged
+dictionaries in the `dict/` folder, or you can translate to your own language! If
+you do make a translation, please send it our way by a pull request or an email
+to michael@jankdota.com so we can include it for others to use as well.
