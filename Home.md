@@ -1,3 +1,8 @@
-Watch this space.
+Welcome to the Jankbot Wiki!
 
-Info to be added [eventually]
+## Major Topics
+* [[Installation & Setup]]
+* [[Administrating Your Jankbot]]
+
+## For Developers
+* [[The Module API]]
