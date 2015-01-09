@@ -1,3 +1,5 @@
+## Set Up Admin Privilages
+
 To use the admin commands, you will need to let Jankbot know who is an admin. To
 do this, you will need to add the Steam ID numbers to the config file. To find
 out your steam ID number, run Jankbot and message him saying "ping". Jankbot
@@ -31,7 +33,7 @@ by commas.
 Jankbot shows logs in the command line, but also saves logs in a file called
 `output.log`.
 
-**Out of the box, Jankbot supports the following admin commands**:
+## Admin Commands
 
 `admin quit` shuts down Jankbot (Note: if you run Jankbot with forever he will
 simply restart)
