@@ -18,7 +18,7 @@ Next, using a terminal, run:
 
 `cd /path/to/jankbot/folder` (Be sure to use the path you unzipped it to!)
 
-Then, run `npm install --production`
+Then, run `./install`
 
 You will see a bunch of text. You may see a lot of warnings. Don't worry about that
 stuff.
