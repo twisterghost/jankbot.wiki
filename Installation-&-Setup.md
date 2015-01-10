@@ -20,11 +20,11 @@ Next, using a terminal, run:
 
 Then, run `npm install`
 
-You will see a bunch of text. If you aren't a programmer, don't worry about that
+You will see a bunch of text. You may see a lot of warnings. Don't worry about that
 stuff.
 
-**NOTE:** You may have issues installing the NodeJS packages for Steam. It is
-*recommended* that you use a linux operating system and use NodeJS v0.10.x
+**NOTE:** You may have issues installing the NodeJS packages for Steam on Windows. It is
+*recommended* that you use a linux operating system and use NodeJS v0.10.x. See [this page](https://github.com/twisterghost/jankbot/wiki/Windows-Prerequisites) for more info on Windows setup.
 
 Once the packages are installed, you will need to set up the config file.
 
@@ -47,9 +47,9 @@ Create a file called `config.json` and use this template:
 
 Let's run through this quickly. This file is loaded into Jankbot and configures
 him to run to your specifications. Set the username and password to match the
-credientials of the steam account you want Jankbot to use.
+credentials of the steam account you want Jankbot to use.
 
-The next part is `"admins" : [],`. This is a list of the administator accounts
+The next part is `"admins" : [],`. This is a list of the administrator accounts
 that Jankbot should accept admin commands from.
 
 Now we have `"displayName" : "Jankbot",`. This is pretty self explanatory. This
