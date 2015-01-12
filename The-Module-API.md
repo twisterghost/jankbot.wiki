@@ -24,7 +24,7 @@ same file name as you put in `module.json`) and begin writing your module!
 
 Your module needs to have at least these three functions exported:
 
-##### exports.handle(input, source)
+##### `exports.handle(input, source)`
 
 is the hook into Jankbot's execution system. Jankbot will pass the raw text
 and the ID of the user who sent the command to this function (input and source).
@@ -35,11 +35,11 @@ Returning `true` to Jankbot will stop other modules from checking the input. If
 for some reason you want to handle the input but still allow other modules to
 execute, simply do your work here and do not return anything.
 
-##### exports.onExit()
+##### `exports.onExit()`
 
 runs when Jankbot is shutting down. Useful for ensuring proper saves.
 
-##### exports.getHelp()
+##### `exports.getHelp()`
 
 returns the help string for your module for when the a user
 says 'help' to Jankbot.
@@ -57,8 +57,8 @@ Replacing 'modulename' with the module you need.
 
 The 3 core modules are:
 
-1. [friends.js](https://github.com/twisterghost/jankbot/wiki/Code-Module:-friends.js)
-2. [logger.js](https://github.com/twisterghost/jankbot/wiki/Core-Module:-logger.js)
-3. [dota2.js](https://github.com/twisterghost/jankbot/wiki/Core-Module:-dota2.js)
+1. [friends.js](https://github.com/twisterghost/jankbot/wiki/Code-Module:-friends.js) for managing friend data and sending messages
+2. [logger.js](https://github.com/twisterghost/jankbot/wiki/Core-Module:-logger.js) for logging data and errors to the console and log file
+3. [dota2.js](https://github.com/twisterghost/jankbot/wiki/Core-Module:-dota2.js) for doing in-game functionality
 
 
