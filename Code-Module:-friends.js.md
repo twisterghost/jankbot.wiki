@@ -35,7 +35,7 @@ Sets the mute status for the given user to on (true) or off (false).
 
 Messages the user with the given id the given message.
 
-##### `friends.broadcast(message, id)`
+##### `friends.broadcast(id, message)`
 
 Broadcasts a message to every user except the user with the given ID.
 
