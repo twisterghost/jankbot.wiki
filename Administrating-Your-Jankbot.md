@@ -20,8 +20,6 @@ If your steam ID was 12345654321, your config file would look like this:
   "username": "your_bot_account_username",
   "password": "your_bot_account_password",
   "admins" : ["12345654321"],
-  "modules" : [
-  ],
   "displayName" : "Jankbot",
   "dictionary"  : "english.json"
 }
