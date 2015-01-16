@@ -30,6 +30,8 @@ If you want to use [pm2](https://github.com/Unitech/pm2) to keep Jankbot running
 **NOTE:** You may have issues installing the NodeJS packages for Steam on Windows. It is
 *recommended* that you use a linux operating system and use NodeJS v0.10.x. See [this page](https://github.com/twisterghost/jankbot/wiki/Windows-Prerequisites) for more info on Windows setup.
 
+Windows installations are unsupported at the moment, but very possible to do. It may just take some installations and tinkering.
+
 Instructions for windows installation are the same as they are for Linux and OSX, except:
 
 * You must install the prerequisites as outlined in the link above
