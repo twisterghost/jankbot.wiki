@@ -11,7 +11,7 @@ Keep in mind that in order to have a fully privilaged Steam account, **you must
 make at least one transaction on the account.** If you do not do this, you will
 not be able to add the bot to your friends list.
 
-**Linux/OSX Instructions**
+### Linux/OSX Instructions
 
 **To begin**, download the latest release of Jankbot
 [here on Github](https://github.com/twisterghost/jankbot/releases).
@@ -63,7 +63,7 @@ to michael@jankdota.com so we can include it for others to use as well.
 
 Once everything is set up, you can run jankbot with `./jankbot`.
 
-**Windows Instructions**
+### Windows Instructions
 
 **NOTE:** You may have issues installing the NodeJS packages for Steam on Windows. It is
 *recommended* that you use a linux operating system and use NodeJS v0.10.x. See [this page](https://github.com/twisterghost/jankbot/wiki/Windows-Prerequisites) for more info on Windows setup.
