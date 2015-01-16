@@ -11,6 +11,8 @@ Keep in mind that in order to have a fully privilaged Steam account, **you must
 make at least one transaction on the account.** If you do not do this, you will
 not be able to add the bot to your friends list.
 
+To disable Steam Guard, log into Steam with the account, go to the 'Steam' menu dropdown and choose 'Settings'. Click on the 'Account' tab then click on the 'Manage Steam Guard Account Security' button and disable it.
+
 ### Linux/OSX Instructions
 
 1. Download the latest release of Jankbot [here on Github](https://github.com/twisterghost/jankbot/releases).
