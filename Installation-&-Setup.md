@@ -11,6 +11,8 @@ Keep in mind that in order to have a fully privilaged Steam account, **you must
 make at least one transaction on the account.** If you do not do this, you will
 not be able to add the bot to your friends list.
 
+**Linux/OSX Instructions**
+
 **To begin**, download the latest release of Jankbot
 [here on Github](https://github.com/twisterghost/jankbot/releases).
 
@@ -23,12 +25,9 @@ Then, run `./install`
 You will see a bunch of text. You may see a lot of warnings. Don't worry about that
 stuff.
 
-**NOTE:** You may have issues installing the NodeJS packages for Steam on Windows. It is
-*recommended* that you use a linux operating system and use NodeJS v0.10.x. See [this page](https://github.com/twisterghost/jankbot/wiki/Windows-Prerequisites) for more info on Windows setup.
-
 Once the packages are installed, you will need to set up the config file.
 
-**Option 1: Run `node config` and go through the steps.**
+**Option 1: Run `./config` and go through the steps.**
 
 **Option 2: Follow the instructions below to do it manually**
 
@@ -61,3 +60,17 @@ specify the dictionary to use on this line. You can use any of the pre-packaged
 dictionaries in the `dict/` folder, or you can translate to your own language! If
 you do make a translation, please send it our way by a pull request or an email
 to michael@jankdota.com so we can include it for others to use as well.
+
+Once everything is set up, you can run jankbot with `./jankbot`.
+
+**Windows Instructions**
+
+**NOTE:** You may have issues installing the NodeJS packages for Steam on Windows. It is
+*recommended* that you use a linux operating system and use NodeJS v0.10.x. See [this page](https://github.com/twisterghost/jankbot/wiki/Windows-Prerequisites) for more info on Windows setup.
+
+Instructions for windows installation are the same as they are for Linux and OSX, except:
+
+* You must install the prerequisites as outlined in the link above
+* Run `npm install --production` instead of `./install`
+* Run `node scripts/config.js` instead of `./config`
+* Run `node jankbot.js` instead of `./jankbot`
