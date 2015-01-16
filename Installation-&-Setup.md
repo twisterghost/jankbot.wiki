@@ -23,6 +23,8 @@ You can also [Manually create the config file](https://github.com/twisterghost/j
 
 Once everything is set up, you can run jankbot with `./jankbot`.
 
+If you want to use [pm2](https://github.com/Unitech/pm2) to keep Jankbot running, you can use `pm2 start jankbot.js` instead of `./jankbot`. You must have pm2 installed to do this (`npm install -g pm2`)
+
 ### Windows Instructions
 
 **NOTE:** You may have issues installing the NodeJS packages for Steam on Windows. It is
