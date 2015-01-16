@@ -13,23 +13,15 @@ not be able to add the bot to your friends list.
 
 ### Linux/OSX Instructions
 
-**To begin**, download the latest release of Jankbot
-[here on Github](https://github.com/twisterghost/jankbot/releases).
-
-Next, using a terminal, run:
-
-`cd /path/to/jankbot/folder` (Be sure to use the path you unzipped it to!)
-
-Then, run `./install`
-
-You will see a bunch of text. You may see a lot of warnings. Don't worry about that
-stuff.
+* download the latest release of Jankbot [here on Github](https://github.com/twisterghost/jankbot/releases).
+* Next, using a terminal, run: `cd /path/to/jankbot/folder` (Be sure to use the path you unzipped it to!)
+* Run `./install` You will see a bunch of text. You may see a lot of warnings. Don't worry about that
+stuff. If you get error messages and it stops quickly, you may have an issue with the version of NodeJS you have installed. Be sure it is version 0.10 or higher.
 
 Once the packages are installed, you will need to set up the config file.
 
-**Option 1: Run `./config` and go through the steps.**
-
-**Option 2: Follow the instructions below to do it manually**
+* Option 1: Run `./config` and go through the steps.
+* Option 2: Follow the instructions below to do it manually
 
 Create a file called `config.json` and use this template:
 
