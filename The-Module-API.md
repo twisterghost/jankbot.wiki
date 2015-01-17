@@ -44,7 +44,17 @@ runs when Jankbot is shutting down. Useful for ensuring proper saves.
 returns the help string for your module for when the a user
 says 'help' to Jankbot.
 
-#### Core Modules
+#### Optional Module Exports
+
+##### `exports.compatible`
+
+A string of the version number of Jankbot which your module is compatible with. The string should be three numbers separated by dots: `"2.0.0"`. You can use `*` in place of a number for a wildcard: `"2.0.*"`. Jankbot will read this string and compare it to his own internal version number, warning the user if the current Jankbot version is incompatible.
+
+##### `exports.setDictionary(dictionaryFileName)`
+
+If Jankbot sees this function exported in your module, he will pass in the file name of the dictionary being used in the main Jankbot modules. You can in turn use this to load your own dictionary and localize your module.
+
+### Core Modules
 
 Jankbot has 3 core modules to give functionality to modules. To use these
 modules, simply require them to your file with:
