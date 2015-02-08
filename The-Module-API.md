@@ -39,10 +39,9 @@ execute, simply do your work here and do not return anything.
 
 runs when Jankbot is shutting down. Useful for ensuring proper saves.
 
-##### `exports.getHelp()`
+##### `exports.getHelp(isAdmin)`
 
-returns the help string for your module for when the a user
-says 'help' to Jankbot.
+returns the help string for your module for when the a user says 'help' to Jankbot. `isAdmin` is true if the requesting user is an administrator for this Jankbot. Use this flag to optionally return any admin-only command help for your module.
 
 #### Optional Module Exports
 
