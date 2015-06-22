@@ -6,3 +6,5 @@ Welcome to the Jankbot Wiki!
 
 ## For Developers
 * [[The Module API]]
+    * [Friend list management](https://github.com/twisterghost/jankbot/wiki/Code-Module:-friends.js)
+    * [Dota 2 integration](https://github.com/twisterghost/jankbot/wiki/Core-Module:-dota2.js)
