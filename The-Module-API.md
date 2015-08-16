@@ -76,3 +76,7 @@ The 3 core modules are:
 ### Publish your module
 
 Just like any other Node.js package, you can publish your Jankbot module to `npm` with `npm publish`. This allows you to specify dependencies in a `package.json` file. If you publish your Jankbot module to npm, we recommend prefixing your package name with `jankbot-` to ensure that Jankbot modules are easily found and identified. For example, if you were writing a message of the day module, you could title it `jankbot-motd`.
+
+#### NPM development tip
+
+When designing your Jankbot package to publish to npm, you can simulate an npm installation using your local directory. If you have a Jankbot install at `/home/jankbot` and you are developing your module at `/home/mymodule`, you can go to your Jankbot folder and run `npm install ../mymodule` to have npm install it as if it were installing from the npm registry.
