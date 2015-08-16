@@ -12,7 +12,8 @@ this:
   "author": "Author Name",
   "main": "module-file.js",
   "license": "MIT",
-  "description": "Description of the module"
+  "description": "Description of the module",
+  "compatibility": "2.1.0" // The version of Jankbot supported by this module (semver)
 }
 ```
 
@@ -45,7 +46,9 @@ returns the help string for your module for when the a user says 'help' to Jankb
 
 #### Optional Module Exports
 
-##### `exports.compatible`
+##### `exports.compatible` - Deprecated
+
+This export is deprecated. It is preferred to specify your module compatibility in your `module.json` file.
 
 A string of the version number of Jankbot which your module is compatible with. The string should be three numbers separated by dots: `"2.0.0"`. You can use `*` in place of a number for a wildcard: `"2.0.*"`. Jankbot will read this string and compare it to his own internal version number, warning the user if the current Jankbot version is incompatible.
 
@@ -70,4 +73,6 @@ The 3 core modules are:
 2. [logger.js](https://github.com/twisterghost/jankbot/wiki/Core-Module:-logger.js) for logging data and errors to the console and log file
 3. [dota2.js](https://github.com/twisterghost/jankbot/wiki/Core-Module:-dota2.js) for doing in-game functionality
 
+### Publish your module
 
+Just like any other Node.js package, you can publish your Jankbot module to `npm` with `npm publish`. This allows you to specify dependencies in a `package.json` file. If you publish your Jankbot module to npm, we recommend prefixing your package name with `jankbot-` to ensure that Jankbot modules are easily found and identified. For example, if you were writing a message of the day module, you could title it `jankbot-motd`.
