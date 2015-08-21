@@ -10,6 +10,10 @@ Returns the current known steam name of the given user id.
 Returns the steam ID of the given steam name. Set `fuzzy` to true to use fuzzy
 search.
 
+##### `friends.isAdmin(id)`
+
+Returns `true` if the given userid is listed as an administrator in `data/config.json`
+
 ##### `friends.set(id, property, value)`
 
 Sets an arbitrary property on the user with the given id.
