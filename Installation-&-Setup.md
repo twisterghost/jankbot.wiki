@@ -17,15 +17,15 @@ To disable Steam Guard, log into Steam with the account, go to the 'Steam' menu 
 
 1. Download the latest release of Jankbot [here on Github](https://github.com/twisterghost/jankbot/releases).
 2. Next, using a terminal, run: `cd /path/to/jankbot/folder` (Be sure to use the path you unzipped it to!)
-3. Run `./install` You will see a bunch of text. You may see a lot of warnings. Don't worry about that
+3. Run `npm install --production` You will see a bunch of text. You may see a lot of warnings. Don't worry about that
 stuff. If you get error messages and it stops quickly, you may have an issue with the version of NodeJS you have installed. Be sure it is version 0.10 or higher.
-4. Run `./config` and go through the steps.
+4. Run `npm run config` and go through the steps. Be sure to include `run`!
 
 You can also [Manually create the config file](https://github.com/twisterghost/jankbot/wiki/Manually-Editing-config.json) if you want.
 
-Once everything is set up, you can run jankbot with `./jankbot`.
+Once everything is set up, you can run jankbot with `npm start`.
 
-If you want to use [pm2](https://github.com/Unitech/pm2) to keep Jankbot running, you can use `pm2 start jankbot.js` instead of `./jankbot`. You must have pm2 installed to do this (`npm install -g pm2`, may require admin privileges depending on your OS).
+If you want to use [pm2](https://github.com/Unitech/pm2) to keep Jankbot running, you can use `pm2 start jankbot.js` instead of `npm start`. You must have pm2 installed to do this (`npm install -g pm2`, may require admin privileges depending on your OS).
 
 ### Windows Instructions
 
@@ -37,6 +37,3 @@ Windows installations are unsupported at the moment, but very possible to do. It
 Instructions for windows installation are the same as they are for Linux and OSX, except:
 
 * You must install the prerequisites as outlined in the link above
-* Run `npm install --production` instead of `./install`
-* Run `node scripts/config.js` instead of `./config`
-* Run `node jankbot.js` instead of `./jankbot`
