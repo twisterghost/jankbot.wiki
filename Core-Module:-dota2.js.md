@@ -1,7 +1,6 @@
-The good stuff. This module gives access to Dota 2 functionality. This core
-module is very new and only has a few built in functions, but exposes `client`,
-which is the full Dota2 client. For more info, see
-[node-dota2](https://github.com/RJacksonm1/node-dota2)
+The good stuff. This module gives access to Dota 2 functionality. This core module is very new and only has a few built in functions, but exposes a node-dota2 client with `dota2.getClient()`, For more info, see [node-dota2](https://github.com/RJacksonm1/node-dota2).
+
+> **Note**: `dota2.getClient()` will only return a dota client once `dota2.launch()` is called, otherwise, it returns `undefined`
 
 ##### `dota2.launch()`
 
