@@ -13,4 +13,4 @@ Quits Dota for Jankbot. Always use this function instead of the direct `dota2.cl
 
 ##### `dota2.dota2`
 
-An instance of `node-dota2`. You can see a full list of functionality for `dota2.client` by reading the [node-dota2 readme](https://github.com/RJacksonm1/node-dota2)
+An instance of `node-dota2`. You can see a full list of functionality for `dota2.dota2` by reading the [node-dota2 readme](https://github.com/RJacksonm1/node-dota2)
