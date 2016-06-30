@@ -40,6 +40,10 @@ execute, simply do your work here and do not return anything.
 
 runs when Jankbot is shutting down. Useful for ensuring proper saves.
 
+##### `exports.onBotLogin(bot)`
+
+Runs when Jankbot successfully logs in to steam. This function is passed the node-steam bot as the first parameter.
+
 ##### `exports.getHelp(isAdmin)`
 
 returns the help string for your module for when the a user says 'help' to Jankbot. `isAdmin` is true if the requesting user is an administrator for this Jankbot. Use this flag to optionally return any admin-only command help for your module.
