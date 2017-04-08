@@ -3,11 +3,11 @@
 **This page has the installation instructions for Jankbot**
 
 You will need:
-* NodeJS v4.2.x or higher
+* NodeJS v6.10.x or higher
 * NPM (comes with NodeJS)
-* A Steam account with full privilages (and Steam Guard disabled)
+* A Steam account with full privileges (and Steam Guard disabled, at least one purchase)
 
-Keep in mind that in order to have a fully privilaged Steam account, **you must
+Keep in mind that in order to have a fully privileged Steam account, **you must
 make at least one transaction on the account.** If you do not do this, you will
 not be able to add the bot to your friends list.
 
