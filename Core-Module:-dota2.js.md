@@ -1,3 +1,9 @@
+```javascript
+const dota2 = require('../../core/dota2.js');
+
+dota2.launch();
+```
+
 The good stuff. This module gives access to Dota 2 functionality. This core module is very new and only has a few built in functions, but exposes a node-dota2 client with `dota2.getClient()`, For more info, see [node-dota2](https://github.com/RJacksonm1/node-dota2).
 
 ##### `dota2.launch()`
