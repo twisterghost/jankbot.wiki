@@ -21,14 +21,14 @@ Edit `module.json` to your liking. This is the file Jankbot will use to identify
 
 #### `exports.handle(input, source)`
 
-is the hook into Jankbot's execution system. Jankbot will pass the raw text
-and the ID of the user who sent the command to this function (input and source).
+is the hook into Jankbot's message handling system. Jankbot will pass the raw text
+and the ID of the user who sent the command to this function (input and source respectively).
 This function should parse the user input and decide if your module is capable
 of handling the input, and if so, act upon the input. This function should
 return `true` if it handles the input, and false (or no return) otherwise.
-Returning `true` to Jankbot will stop other modules from checking the input. If
+Returning `true` will stop other modules from checking the input. If
 for some reason you want to handle the input but still allow other modules to
-execute, simply do your work here and do not return anything.
+execute, do your work here and do not return anything.
 
 #### `exports.onExit()`
 
@@ -36,32 +36,30 @@ runs when Jankbot is shutting down. Useful for ensuring proper saves.
 
 #### `exports.onBotLogin(bot)`
 
-Runs when Jankbot successfully logs in to steam. This function is passed the node-steam bot as the first parameter.
+Runs when Jankbot successfully logs in to steam. This function is passed the `node-steam` bot instance as the first parameter.
 
 #### `exports.getHelp(isAdmin)`
 
-returns the help string for your module for when the a user says 'help' to Jankbot. `isAdmin` is true if the requesting user is an administrator for this Jankbot. Use this flag to optionally return any admin-only command help for your module.
+should return the help string for your module for when the a user says 'help' to Jankbot. `isAdmin` is true if the requesting user is an administrator for this Jankbot. Use this flag to optionally return any admin-only command help for your module.
 
-#### `exports.compatible` - Deprecated
-
-This export is deprecated. It is preferred to specify your module compatibility in your `module.json` file.
-
-A string of the version number of Jankbot which your module is compatible with. The string should be three numbers separated by dots: `"2.0.0"`. You can use `*` in place of a number for a wildcard: `"2.0.*"`. Jankbot will read this string and compare it to his own internal version number, warning the user if the current Jankbot version is incompatible.
+Jankbot will call `getHelp` on every module when a user sends the message `"help"`, and combine them into a response to that user.
 
 #### `exports.setDictionary(dictionaryFileName)`
 
-If Jankbot sees this function exported in your module, he will pass in the file name of the dictionary being used in the main Jankbot modules. You can in turn use this to load your own dictionary and localize your module.
+If Jankbot sees this function exported in your module, it will pass in the file name of the dictionary being used in the main Jankbot modules. You can in turn use this to load your own dictionary and localize your module.
+
+For example, if this Jankbot instance is using `english.json` as its core dictionary, it will pass `'english.json'` to this function, prompting your module to use its own `english.json` dictionary file. This is more advanced, but allows you to add localization to your module in tandem with Jankbot's localization.
 
 ### Core Modules
 
 Jankbot has 3 core modules to give functionality to modules. To use these
-modules, simply require them to your file with:
+modules, require them to your file with:
 
 ```javascript
 var modulename = require('../../core/modulename');
 ```
 
-Replacing 'modulename' with the module you need.
+Replacing `modulename` with the module you need.
 
 The 3 core modules are:
 
