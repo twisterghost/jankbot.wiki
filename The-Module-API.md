@@ -1,10 +1,8 @@
-Jankbot is designed to be extended by modules. This means anyone can write
-extensions for Jankbot using the absurdly simple Jankbot API.
+Jankbot is designed to be extended by modules. These modules are written in NodeJS and use a simple API to interact with the core of Jankbot. Modules can interact directly with the bot, friends list, and any functionality you can think of within the world of NodeJS. Think of Jankbot as a front-end to your module.
 
 ### Square 1
 
-Create a directory for your module and add a `module.json` file that looks like
-this:
+Create a directory for your module and add a `module.json` file that looks like this:
 
 ```javascript
 {
@@ -13,19 +11,15 @@ this:
   "main": "module-file.js",
   "license": "MIT",
   "description": "Description of the module",
-  "compatibility": "2.1.0" // The version of Jankbot supported by this module (semver)
+  "compatibility": "4.0.0" // The version of Jankbot supported by this module (semver)
 }
 ```
 
-Edit `module.json` to your liking. This is the file Jankbot will use to identify
-your module when it is loading. After that, just make your module file (with the
-same file name as you put in `module.json`) and begin writing your module!
+Edit `module.json` to your liking. This is the file Jankbot will use to identify your module when it is loading. After that, make your module file (with the same file name as you put in `module.json` as "main") and begin writing your module.
 
 ### The API
 
-Your module needs to have at least these three functions exported:
-
-##### `exports.handle(input, source)`
+#### `exports.handle(input, source)`
 
 is the hook into Jankbot's execution system. Jankbot will pass the raw text
 and the ID of the user who sent the command to this function (input and source).
@@ -36,27 +30,25 @@ Returning `true` to Jankbot will stop other modules from checking the input. If
 for some reason you want to handle the input but still allow other modules to
 execute, simply do your work here and do not return anything.
 
-##### `exports.onExit()`
+#### `exports.onExit()`
 
 runs when Jankbot is shutting down. Useful for ensuring proper saves.
 
-##### `exports.onBotLogin(bot)`
+#### `exports.onBotLogin(bot)`
 
 Runs when Jankbot successfully logs in to steam. This function is passed the node-steam bot as the first parameter.
 
-##### `exports.getHelp(isAdmin)`
+#### `exports.getHelp(isAdmin)`
 
 returns the help string for your module for when the a user says 'help' to Jankbot. `isAdmin` is true if the requesting user is an administrator for this Jankbot. Use this flag to optionally return any admin-only command help for your module.
 
-#### Optional Module Exports
-
-##### `exports.compatible` - Deprecated
+#### `exports.compatible` - Deprecated
 
 This export is deprecated. It is preferred to specify your module compatibility in your `module.json` file.
 
 A string of the version number of Jankbot which your module is compatible with. The string should be three numbers separated by dots: `"2.0.0"`. You can use `*` in place of a number for a wildcard: `"2.0.*"`. Jankbot will read this string and compare it to his own internal version number, warning the user if the current Jankbot version is incompatible.
 
-##### `exports.setDictionary(dictionaryFileName)`
+#### `exports.setDictionary(dictionaryFileName)`
 
 If Jankbot sees this function exported in your module, he will pass in the file name of the dictionary being used in the main Jankbot modules. You can in turn use this to load your own dictionary and localize your module.
 
