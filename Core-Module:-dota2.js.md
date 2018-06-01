@@ -10,6 +10,4 @@ Quits Dota for Jankbot. Always use this function instead of the direct `dota2.cl
 
 ##### `dota2.getClient()`
 
-An instance of `node-dota2`. You can see a full list of functionality by reading the [node-dota2 readme](https://github.com/RJacksonm1/node-dota2)
-
-> **Note**: `dota2.getClient()` will only return a dota client once `dota2.launch()` is called, otherwise, it returns `undefined`
+An instance of `node-dota2@6.0.1`. You can see a full list of functionality by reading the [node-dota2 readme](https://github.com/RJacksonm1/node-dota2)
