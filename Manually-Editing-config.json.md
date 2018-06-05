@@ -22,7 +22,11 @@ that Jankbot should accept admin commands from. These should be strings of the
 account ID. For example:
 
 ```
-  "admins": ["12345"],
+// Correct:
+  "admins": ["12345", "67890"],
+
+// Incorrect:
+  "admins": [12345, 67890],
 ```
 
 Now we have `"displayName" : "Jankbot",`. This is pretty self explanatory. This
