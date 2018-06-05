@@ -3,7 +3,7 @@
 **This page has the installation instructions for Jankbot**
 
 You will need:
-* NodeJS v6.10.x or higher
+* NodeJS v8.9.1 or higher
 * NPM (comes with NodeJS)
 * A Steam account with full privileges (and Steam Guard disabled, at least one purchase)
 
