@@ -18,7 +18,12 @@ him to run to your specifications. Set the username and password to match the
 credentials of the steam account you want Jankbot to use.
 
 The next part is `"admins" : [],`. This is a list of the administrator accounts
-that Jankbot should accept admin commands from.
+that Jankbot should accept admin commands from. These should be strings of the
+account ID. For example:
+
+```
+  "admins": ["12345"],
+```
 
 Now we have `"displayName" : "Jankbot",`. This is pretty self explanatory. This
 is the name Jankbot will show up as on your friends list.
